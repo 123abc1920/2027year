@@ -1,0 +1,17 @@
+// custom.scss
+// Add your own Sass here. It is compiled on top of your Bootstrap variables.
+@import "./variables";
+@import "bootstrap/scss/bootstrap";
+
+@font-face {
+  font-family: "Hachi Maru Pop";
+  src: url("../assets/Hachi_Maru_Pop/HachiMaruPop-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+.box-card {
+  aspect-ratio: 9 / 10;
+  width: 20vw;
+}
