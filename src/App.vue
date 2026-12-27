@@ -3,92 +3,90 @@ import { ref, onMounted, onUnmounted } from "vue";
 import { motion, AnimatePresence, useSpring } from 'motion-v'
 import confetti from 'canvas-confetti';
 
-import Navbar from "./components/Navbar.vue";
 import TextCard from "./components/TextCard.vue";
 import ImageCard from "./components/ImageCard.vue";
 import BigImage from "./components/BigImage.vue";
 
-import testImg from "./assets/test.png";
+import january from "./assets/arts/january.png";
+import february from "./assets/arts/february.png";
+import march from "./assets/arts/march.png";
+import april from "./assets/arts/april.png";
+import may from "./assets/arts/may.jpg";
+import june from "./assets/arts/june.png";
+import july from "./assets/arts/july.png";
+import august from "./assets/arts/august.png";
+import september from "./assets/arts/september.png";
+import october from "./assets/arts/october.png";
+import november from "./assets/arts/novebmer.png";
+import december from "./assets/arts/december.png";
 
 const isCurtains = ref(true);
 
 const openedId = ref(null);
 
 const images = ref([
-  { id: 1, content: testImg },
-  { id: 2, content: testImg },
-  { id: 3, content: testImg },
-  { id: 4, content: testImg },
-  { id: 5, content: testImg },
-  { id: 6, content: testImg },
-  { id: 7, content: testImg },
-  { id: 8, content: testImg },
-  { id: 9, content: testImg },
-  { id: 10, content: testImg },
-  { id: 11, content: testImg },
-  { id: 12, content: testImg },
+  { id: 1, content: january },
+  { id: 2, content: february },
+  { id: 3, content: march },
+  { id: 4, content: april },
+  { id: 5, content: may },
+  { id: 6, content: june },
+  { id: 7, content: july },
+  { id: 8, content: august },
+  { id: 9, content: september },
+  { id: 10, content: october },
+  { id: 11, content: november },
+  { id: 12, content: december },
 ]);
 
 const texts = ref([
   {
     id: 1,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "January",
   },
   {
     id: 2,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "December",
   },
   {
     id: 3,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "November",
   },
   {
     id: 4,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "October",
   },
   {
     id: 5,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "September",
   },
   {
     id: 6,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "August",
   },
   {
     id: 7,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "July",
   },
   {
     id: 8,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "June",
   },
   {
     id: 9,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "May",
   },
   {
     id: 10,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "April",
   },
   {
     id: 11,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "March",
   },
   {
     id: 12,
-    content:
-      "Some quick example text to build on the card title and make up the bulk of the card's content.",
+    content: "February",
   },
 ]);
 

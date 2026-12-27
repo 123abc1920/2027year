@@ -8,8 +8,9 @@ defineProps({
 </script>
 
 <template>
-    <div class="card border-transparent border-0 mb-3 w-50 mx-auto">
-        <img class="object-fit-scale rounded-5 w-100" :src="image" />
+    <div class="card border-0 bg-transparent mb-3 mx-auto align-items-center justify-content-center"
+        style="height: 80vh;">
+        <img class="rounded-5 mh-100 mw-100 object-fit-contain" :src="image" />
     </div>
 </template>
 
